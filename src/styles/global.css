@@ -103,3 +103,14 @@ body {
 .d3 { animation-delay: .36s; }
 .d4 { animation-delay: .50s; }
 .d5 { animation-delay: .64s; }
+
+:root {
+  --primary-blue: #004aad;
+  --secondary-blue: #002d6b;
+  --bg-white: #ffffff;
+}
+
+body {
+  background-color: var(--bg-white);
+  color: #333;
+}

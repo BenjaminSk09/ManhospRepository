@@ -1,29 +1,22 @@
-import '../styles/nav.css'
+import React from "react";
+import "../styles/nav.css";
+// Salimos de 'components', entramos a 'assets' y tomamos el archivo
+import logo from "../assets/Logo.jpg"; 
 
-export default function Nav() {
-  const scroll = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
-
+const Nav = () => {
   return (
-    <nav className="nav">
-      <div className="nav-brand">
-        <div className="nav-mark">
-          <div className="nav-cross" />
-        </div>
-        <div>
-          <div className="nav-name">MANHOSP</div>
-          <div className="nav-sub">Guatemala</div>
-        </div>
+    <nav className="navbar">
+      <div className="logo-container">
+        <img src={logo} alt="Logo Manhosp" className="nav-logo" />
       </div>
-
-      <ul className="nav-links">
-        <li><a onClick={() => scroll('catalogo')}>Catálogo</a></li>
-        <li><a onClick={() => scroll('nosotros')}>Nosotros</a></li>
-        <li><a onClick={() => scroll('contacto')}>Contacto</a></li>
+      
+      <ul className="nav-menu">
+        <li><a href="#catalog">Catálogo</a></li>
+        <li><a href="#about">Nosotros</a></li>
+        <li><a href="#contact">Contacto</a></li>
       </ul>
-
-      <button className="nav-cta" onClick={() => scroll('contacto')}>
-        Cotizar
-      </button>
     </nav>
-  )
-}
+  );
+};
+
+export default Nav;
