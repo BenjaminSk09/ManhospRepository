@@ -1,0 +1,21 @@
+.ticker-wrap {
+  background: var(--ink2);
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.ticker-move {
+  display: inline-block;
+  animation: ticker 30s linear infinite;
+}
+
+.ticker-item {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: var(--cobalt2);
+  padding: 0 50px;
+  opacity: 0.6;
+}

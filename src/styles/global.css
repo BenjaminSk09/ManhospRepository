@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --ink:     #ffffff;
+  --ink2:    #f4f6fb;
+  --ink3:    #eaeef7;
+  --cobalt:  #1a4fad;
+  --cobalt2: #2563eb;
+  --cobalt3: rgba(37, 99, 235, 0.08);
+  --paper:   #0f172a;
+  --paper2:  rgba(15, 23, 42, 0.6);
+  --paper3:  rgba(15, 23, 42, 0.35);
+  --line:    rgba(37, 99, 235, 0.12);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ink);
+  color: var(--paper);
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+}
+
+.serif {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 10px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--cobalt2);
+  margin-bottom: 20px;
+}
+
+.eyebrow::before {
+  content: '';
+  display: block;
+  width: 24px;
+  height: 1px;
+  background: var(--cobalt2);
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(36px, 5vw, 56px);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--paper);
+  margin-bottom: 48px;
+}
+
+.section-title em {
+  color: var(--cobalt2);
+  font-style: italic;
+}
+
+.wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 52px;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.fade-up {
+  opacity: 0;
+  animation: fadeUp 1s cubic-bezier(.16,1,.3,1) both;
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s ease both;
+}
+
+.d1 { animation-delay: .08s; }
+.d2 { animation-delay: .22s; }
+.d3 { animation-delay: .36s; }
+.d4 { animation-delay: .50s; }
+.d5 { animation-delay: .64s; }

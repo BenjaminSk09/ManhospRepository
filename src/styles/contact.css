@@ -1,0 +1,26 @@
+/* Contact */
+.contact { padding: 120px 0; background: var(--ink2); }
+.contact-box { max-width: 600px; }
+.contact-info { font-size: 20px; color: var(--paper2); margin-bottom: 48px; }
+.contact-links { display: flex; flex-direction: column; gap: 20px; }
+.c-link {
+  font-size: 18px;
+  color: var(--cobalt2);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  width: fit-content;
+  transition: 0.3s;
+}
+.c-link:hover { border-color: var(--cobalt2); }
+
+/* Footer */
+.footer { padding: 60px 0; border-top: 1px solid var(--line); background: var(--ink); }
+.footer-content { display: flex; justify-content: space-between; align-items: center; }
+.f-logo { display: flex; flex-direction: column; gap: 4px; }
+.f-logo span { font-size: 24px; letter-spacing: 4px; }
+.f-logo small { font-size: 9px; color: var(--paper3); letter-spacing: 2px; }
+.f-tagline { font-size: 11px; color: var(--paper3); text-transform: uppercase; letter-spacing: 1px; }
+
+@media (max-width: 600px) {
+  .footer-content { flex-direction: column; gap: 30px; text-align: center; }
+}
